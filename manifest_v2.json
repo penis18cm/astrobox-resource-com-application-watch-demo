@@ -1,0 +1,49 @@
+{
+  "item": {
+    "id": "com.application.watch.demo",
+    "restype": "quick_app",
+    "name": "无尽战线",
+    "description": "适配小米手环10的独立快应用小游戏，在狭长的手环屏幕上实现色块版图策略玩法，操作精简，抬手就能随时开局。全程适配手环跑道屏，不用手机也能直接游玩，是专门为手环量身打磨的轻量策略作品。",
+    "preview": [
+      "media/b876aca901ee4485cca3ef7545215f86.jpg",
+      "media/屏幕截图 2026-11-26 134145.png",
+      "media/346e4ee97da7e7af67dc80f3987c15e1.jpg"
+    ],
+    "icon": "media/a7d28d1fc4face29ddbed9435acefc5e.jpg",
+    "cover": "media/3e4461fd8d22c36679f92965c2394975.jpg",
+    "author": [
+      {
+        "name": "3xocwn",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "B站",
+      "url": "https://space.bilibili.com/2120226455?spm_id_from=333.1007.0.0",
+      "icon": "video"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.application.watch.demo.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "「1.1.0：优化渲染性能，修复卡顿」"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.application.watch.demo.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
