@@ -21,9 +21,14 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "1.3.0",
+      "version": "1.3.2",
       "file_name": "downloads/com.application.watch.demo.rpk",
-      "versionCode": 4
+      "versionCode": 6
+    },
+    "xmb10nfc": {
+      "version": "1.3.2",
+      "file_name": "downloads/com.application.watch.demo.rpk",
+      "versionCode": 6
     }
   },
   "ext": {}
